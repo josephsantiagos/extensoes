@@ -1,0 +1,110 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Política de privacidade — Vigia de Pregão — alertas para licitantes</title><link rel="stylesheet" href="../estilo.css"></head><body><main><a class="voltar" href="../">← Todas as extensões</a><h1>Política de Privacidade — Vigia de Pregão</h1>
+<p><strong>Última atualização:</strong> 27 de novembro de 2026</p>
+<p>O <strong>Vigia de Pregão</strong> é uma extensão do Google Chrome que acompanha a página da sessão de pregão aberta pelo próprio
+usuário no Compras.gov.br e mostra alertas. Esta política descreve, de acordo com o que o código faz, quais dados a
+extensão usa, onde eles ficam e quais são os seus direitos.</p>
+<h2>1. Resumo</h2>
+<ul>
+<li>Todos os dados ficam <strong>somente no seu navegador</strong>, no armazenamento local da extensão (<code>chrome.storage.local</code>).</li>
+<li>A extensão <strong>não envia dados para nenhum servidor</strong>: não tem back-end, cadastro, anúncios, analytics ou rastreamento.</li>
+<li>A extensão <strong>não faz requisições de rede próprias</strong>: ela só lê o que o portal já está mostrando na aba aberta.</li>
+<li>A extensão <strong>nunca clica, digita, envia mensagem ou dá lance</strong> no portal.</li>
+</ul>
+<h2>2. Dados que a extensão usa</h2>
+<table>
+<thead>
+<tr>
+<th>Dado</th>
+<th>Origem</th>
+<th>Para quê</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CNPJ e razão social da empresa</td>
+<td>Digitados por você</td>
+<td>Destacar e classificar mensagens que citam a sua empresa</td>
+</tr>
+<tr>
+<td>Palavras de alerta, intervalo de verificação, opção de som</td>
+<td>Digitados por você</td>
+<td>Regras dos alertas</td>
+</tr>
+<tr>
+<td>Pregões vigiados (identificador da compra, apelido, URL da sessão)</td>
+<td>Digitados por você</td>
+<td>Saber quais sessões acompanhar e abrir a página</td>
+</tr>
+<tr>
+<td>Conteúdo da página da sessão: texto das mensagens do chat, remetente, item, horário, situação dos itens, fase da compra, contador de mensagens novas, botões de convocação, aviso de login expirado</td>
+<td>Lido da aba aberta do Compras.gov.br</td>
+<td>Detectar novidades e gerar alertas</td>
+</tr>
+<tr>
+<td>Histórico de alertas (data, hora, tipo, texto e destaques)</td>
+<td>Gerado pela extensão</td>
+<td>Mostrar o histórico, contar alertas não lidos e exportar CSV</td>
+</tr>
+<tr>
+<td>Número interno da aba do navegador onde a sessão está aberta</td>
+<td>Navegador</td>
+<td>Voltar para a aba certa e saber se ela ainda responde</td>
+</tr>
+</tbody>
+</table>
+<p>A extensão só lê páginas do endereço <code>https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/</code>. Ela não lê outras
+páginas, não lê seu histórico de navegação e não acessa senhas, certificados digitais ou cookies.</p>
+<p>O texto das mensagens do chat pode conter nomes e CNPJs de outros participantes do pregão, que o próprio portal exibe
+publicamente na sessão. Esses textos ficam guardados só no seu navegador, no histórico, até você apagar.</p>
+<h2>3. Onde os dados ficam e por quanto tempo</h2>
+<ul>
+<li>No armazenamento local da extensão, no seu perfil do Chrome, neste computador.</li>
+<li>O histórico guarda até 2.000 alertas; os mais antigos saem automaticamente.</li>
+<li>Ao remover um pregão, o histórico dele é apagado. Em "Empresa e alertas" → "Apagar tudo", todos os dados são apagados.</li>
+<li>Ao desinstalar a extensão, o Chrome apaga o armazenamento local dela.</li>
+</ul>
+<h2>4. Compartilhamento</h2>
+<p>Nenhum. Não vendemos, não transferimos e não compartilhamos dados com terceiros. Não há serviço externo na versão atual.
+O arquivo CSV exportado é salvo no seu computador e só sai dele se você enviar.</p>
+<h2>5. Permissões da extensão</h2>
+<table>
+<thead>
+<tr>
+<th>Permissão</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>storage</code></td>
+<td>Guardar configuração, pregões e histórico no seu navegador</td>
+</tr>
+<tr>
+<td><code>sidePanel</code></td>
+<td>Mostrar a interface no painel lateral do Chrome</td>
+</tr>
+<tr>
+<td><code>alarms</code></td>
+<td>Conferir, no intervalo escolhido (padrão 2 min, mínimo 1), se a aba da sessão continua aberta e respondendo</td>
+</tr>
+<tr>
+<td><code>notifications</code></td>
+<td>Mostrar os alertas como notificação do Chrome</td>
+</tr>
+<tr>
+<td>Leitura de <code>https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/*</code> (content script)</td>
+<td>Ler a página da sessão aberta para detectar mensagens, convocações e mudanças de situação</td>
+</tr>
+</tbody>
+</table>
+<h2>6. Seus direitos (LGPD)</h2>
+<p>Você tem controle total dos dados: pode ver tudo no painel, exportar em CSV, remover pregões e apagar tudo a qualquer
+momento. Como nenhum dado chega até nós, não temos dados seus para consultar, corrigir ou apagar em servidor.</p>
+<h2>7. Aviso</h2>
+<p>O Vigia de Pregão é uma ferramenta independente, sem vínculo com o governo federal, com o Serpro ou com o
+Compras.gov.br. Confira sempre as informações no portal antes de agir.</p>
+<h2>8. Alterações</h2>
+<p>Se a extensão passar a usar algum serviço externo (por exemplo, alerta por WhatsApp em um plano pago futuro), esta
+política será atualizada antes, com a data acima, e a mudança será informada na página da extensão.</p>
+<h2>9. Contato</h2>
+<p>Pelo e-mail de suporte publicado na página do Vigia de Pregão na Chrome Web Store.</p><footer>Extensões independentes, sem vínculo com órgãos públicos ou com as plataformas citadas. Contato: pelo e-mail de suporte na página da extensão na Chrome Web Store.</footer></main></body></html>
