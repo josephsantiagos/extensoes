@@ -1,0 +1,112 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Política de privacidade — NotaCerta — NFS-e em lote para contadores</title><link rel="stylesheet" href="../estilo.css"></head><body><main><a class="voltar" href="../">← Todas as extensões</a><h1>Política de Privacidade — NotaCerta</h1>
+<p><strong>Última atualização:</strong> 27 de novembro de 2026</p>
+<p>O NotaCerta ("extensão") é uma extensão do Google Chrome que baixa e organiza NFS-e do padrão nacional pela API de
+distribuição do ADN (Ambiente de Dados Nacional da NFS-e). Esta política descreve o que a extensão faz com dados,
+de acordo com o código publicado.</p>
+<h2>1. Resumo</h2>
+<ul>
+<li>Não existe servidor do NotaCerta. Nenhum dado é enviado ao desenvolvedor.</li>
+<li>Tudo o que a extensão guarda fica no armazenamento local do seu Chrome (<code>chrome.storage.local</code>).</li>
+<li>A extensão só se comunica com a API oficial do ADN: <code>adn.nfse.gov.br</code> (produção) e
+  <code>adn.producaorestrita.nfse.gov.br</code> (produção restrita, para testes).</li>
+<li>Não há anúncios, analytics, rastreamento, venda ou compartilhamento de dados.</li>
+</ul>
+<h2>2. Dados que a extensão guarda no seu navegador</h2>
+<table>
+<thead>
+<tr>
+<th>Dado</th>
+<th>Origem</th>
+<th>Para quê</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Empresas cadastradas: nome, CNPJ, ambiente</td>
+<td>digitados por você</td>
+<td>identificar de quem buscar as notas</td>
+</tr>
+<tr>
+<td>Controle da busca: último NSU, horário da última busca, horário da próxima busca liberada</td>
+<td>gerados pela extensão</td>
+<td>continuar de onde parou e respeitar o intervalo de 1 hora do ADN</td>
+</tr>
+<tr>
+<td>XML das NFS-e e dos eventos, como vieram do ADN</td>
+<td>API do ADN</td>
+<td>exportar o ZIP</td>
+</tr>
+<tr>
+<td>Dados extraídos do XML: número, chave, datas, competência, CNPJ/CPF e nome de prestador, tomador e intermediário, município, código do serviço, valores e retenções</td>
+<td>XML das notas</td>
+<td>mostrar a conferência, a contagem e gerar a planilha</td>
+</tr>
+<tr>
+<td>NSU que o ADN confirmou não ter documento</td>
+<td>API do ADN</td>
+<td>tirar esses NSU da conta de faltantes</td>
+</tr>
+</tbody>
+</table>
+<p>Os XML contêm dados de terceiros (clientes e fornecedores das empresas), inclusive CPF de pessoas físicas. Na tela,
+o CPF aparece mascarado. Nas exportações (ZIP e CSV) os dados saem completos, porque são o papel de trabalho do
+contador.</p>
+<h2>3. Certificado digital</h2>
+<p>A API do ADN exige autenticação mútua (mTLS) com certificado ICP-Brasil. Quem apresenta o certificado é o próprio
+Chrome, com a janela "Selecionar um certificado". A extensão não lê, não copia e não guarda o certificado, a senha
+ou o PIN do token.</p>
+<h2>4. Comunicação com a internet</h2>
+<p>As únicas requisições da extensão são consultas <code>GET</code> à API de distribuição do ADN
+(<code>/contribuintes/DFe/{NSU}</code>), com o CNPJ da empresa no parâmetro <code>cnpjConsulta</code>. Essas consultas vão direto do seu
+navegador ao ADN. A extensão não envia dados a nenhum outro endereço e não carrega código remoto.</p>
+<h2>5. Permissões</h2>
+<table>
+<thead>
+<tr>
+<th>Permissão</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sidePanel</code></td>
+<td>mostrar a interface no painel lateral do Chrome</td>
+</tr>
+<tr>
+<td><code>storage</code></td>
+<td>guardar empresas, controle da busca e documentos no navegador</td>
+</tr>
+<tr>
+<td><code>unlimitedStorage</code></td>
+<td>permitir guardar milhares de XML (o limite padrão de 10 MB comporta cerca de 2.500 notas)</td>
+</tr>
+<tr>
+<td><code>https://adn.nfse.gov.br/*</code></td>
+<td>consultar a API de distribuição de NFS-e em produção</td>
+</tr>
+<tr>
+<td><code>https://adn.producaorestrita.nfse.gov.br/*</code></td>
+<td>consultar a mesma API no ambiente de testes do governo</td>
+</tr>
+</tbody>
+</table>
+<p>A extensão não lê, não altera e não injeta nada nas páginas que você visita.</p>
+<h2>6. Por quanto tempo os dados ficam e como apagar</h2>
+<p>Os dados ficam no seu navegador até você apagá-los:</p>
+<ul>
+<li>"Excluir empresa" apaga a empresa e todos os documentos dela;</li>
+<li>"Apagar todos os dados", no rodapé do painel, apaga tudo;</li>
+<li>desinstalar a extensão também apaga o armazenamento dela.</li>
+</ul>
+<p>Para levar os dados para outro lugar, use "Baixar ZIP dos XML" e "Baixar planilha (CSV)".</p>
+<h2>7. LGPD</h2>
+<p>O escritório ou a empresa que usa o NotaCerta continua responsável pelos dados das notas fiscais que baixa e
+exporta. O desenvolvedor do NotaCerta não recebe, não acessa e não trata esses dados, que não saem do navegador do
+usuário a não ser pelas exportações que o próprio usuário faz.</p>
+<h2>8. Alterações</h2>
+<p>Mudanças nesta política serão publicadas com nova data no topo, junto com a nova versão da extensão.</p>
+<h2>9. Contato</h2>
+<p>Pelo e-mail de suporte do desenvolvedor informado na página do NotaCerta na Chrome Web Store.</p>
+<hr />
+<p>O NotaCerta é uma ferramenta independente, sem vínculo com a Receita Federal, o Comitê Gestor da NFS-e ou as
+prefeituras.</p><footer>Extensões independentes, sem vínculo com órgãos públicos ou com as plataformas citadas. Contato: pelo e-mail de suporte na página da extensão na Chrome Web Store.</footer></main></body></html>
