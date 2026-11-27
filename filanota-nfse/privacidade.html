@@ -1,0 +1,121 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Política de privacidade — FilaNota — emissão de NFS-e em lote com revisão</title><link rel="stylesheet" href="../estilo.css"></head><body><main><a class="voltar" href="../">← Todas as extensões</a><h1>Política de Privacidade — FilaNota</h1>
+<p><strong>Última atualização:</strong> 27 de novembro de 2026</p>
+<p>O FilaNota ("a extensão") é uma extensão do Google Chrome que ajuda a preencher notas fiscais de serviço (NFS-e) em
+lote no Emissor Nacional. É uma ferramenta independente e <strong>não oficial</strong>, sem vínculo com a Receita Federal ou com o
+Emissor Nacional. Esta política descreve, com base no que o código da extensão faz, quais dados ela trata, onde eles
+ficam e quais são as suas escolhas.</p>
+<h2>1. Resumo</h2>
+<ul>
+<li>A extensão <strong>não tem servidor</strong> e <strong>não envia dados ao desenvolvedor nem a terceiros</strong>.</li>
+<li>Tudo o que você cadastra fica <strong>somente no seu navegador</strong> (<code>chrome.storage.local</code>).</li>
+<li>A extensão só se comunica com o <strong>Emissor Nacional</strong> (<code>www.nfse.gov.br</code> e <code>www.producaorestrita.nfse.gov.br</code>),
+  dentro da aba e da sessão gov.br que <strong>você</strong> abriu, para fazer o que você faria à mão: preencher o formulário de
+  emissão e ler a lista de Notas Emitidas.</li>
+<li>Não há analytics, anúncios, rastreamento, venda ou compartilhamento de dados.</li>
+</ul>
+<h2>2. Dados que a extensão trata</h2>
+<table>
+<thead>
+<tr>
+<th>Dado</th>
+<th>De onde vem</th>
+<th>Para que serve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Modelos de nota: nome, município, código de tributação nacional, NBS, descrição, opção de tributos aproximados e alíquota do Simples</td>
+<td>Você digita</td>
+<td>Preencher o passo "Serviço" e "Valores" do formulário</td>
+</tr>
+<tr>
+<td>Fila: CPF ou CNPJ do tomador, valor do serviço, data de competência e descrição opcional</td>
+<td>Arquivo CSV que você importa</td>
+<td>Preencher cada nota e procurar duplicadas</td>
+</tr>
+<tr>
+<td>Estado de cada linha, mensagem de erro e o endereço (URL) do rascunho no portal para retomar</td>
+<td>Gerados pela extensão</td>
+<td>Mostrar o andamento e retomar depois de uma queda do portal</td>
+</tr>
+<tr>
+<td>Número, chave de acesso, data de geração e nome do tomador das notas confirmadas</td>
+<td>Lista "Notas Emitidas" do Emissor Nacional, lida na sua sessão</td>
+<td>Confirmar a emissão e montar o resultado</td>
+</tr>
+<tr>
+<td>Ambiente escolhido (Produção ou Produção Restrita)</td>
+<td>Você escolhe</td>
+<td>Saber em qual endereço do Emissor trabalhar</td>
+</tr>
+</tbody>
+</table>
+<p>A extensão <strong>não coleta</strong> senha, certificado digital, dados de login gov.br, histórico de navegação nem conteúdo de
+outros sites.</p>
+<h2>3. Onde os dados ficam</h2>
+<ul>
+<li>No armazenamento local da extensão no seu navegador (<code>chrome.storage.local</code>), no seu computador.</li>
+<li>Os dados de cada nota são enviados <strong>somente ao Emissor Nacional</strong>, quando a extensão preenche o formulário na sua
+  aba, exatamente como se você os digitasse.</li>
+<li>A lista de Notas Emitidas é lida dentro da sua aba do Emissor, na sua sessão, e usada só para conferir duplicadas e
+  confirmar emissões.</li>
+</ul>
+<h2>4. Permissões do navegador</h2>
+<table>
+<thead>
+<tr>
+<th>Permissão</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sidePanel</code></td>
+<td>Mostrar a interface da extensão no painel lateral do Chrome</td>
+</tr>
+<tr>
+<td><code>storage</code></td>
+<td>Guardar modelos, fila e configuração no seu navegador</td>
+</tr>
+<tr>
+<td><code>scripting</code></td>
+<td>Preencher o formulário de emissão e ler a lista de notas emitidas na aba do Emissor Nacional que você abriu</td>
+</tr>
+<tr>
+<td>Acesso a <code>www.nfse.gov.br</code></td>
+<td>Trabalhar no Emissor Nacional (Produção)</td>
+</tr>
+<tr>
+<td>Acesso a <code>www.producaorestrita.nfse.gov.br</code></td>
+<td>Trabalhar na Produção Restrita, o ambiente de testes do Emissor, sem valor fiscal</td>
+</tr>
+</tbody>
+</table>
+<p>A extensão não pede acesso a nenhum outro site.</p>
+<h2>5. Por quanto tempo e como apagar</h2>
+<p>Os dados ficam até você apagá-los:</p>
+<ul>
+<li><strong>Ajustes → Apagar tudo</strong> remove modelos, fila e configuração;</li>
+<li><strong>Remover</strong> apaga uma linha da fila; <strong>Remover emitidas da fila</strong> apaga as já emitidas;</li>
+<li>desinstalar a extensão também apaga o armazenamento dela.</li>
+</ul>
+<p>Você pode <strong>exportar tudo</strong> (Ajustes → Exportar tudo, em JSON) ou <strong>baixar o resultado</strong> da fila (CSV) quando quiser.
+Apagar dados da extensão não afeta as notas já emitidas no Emissor Nacional.</p>
+<h2>6. Dados de terceiros (seus tomadores)</h2>
+<p>A planilha que você importa contém dados dos seus clientes (CPF/CNPJ). Você decide quais dados importar e continua
+responsável por eles, nos termos da Lei Geral de Proteção de Dados (LGPD). A extensão os trata apenas localmente e só
+os envia ao Emissor Nacional para emitir as notas que você confirmar. Na lista, os CPFs aparecem mascarados.</p>
+<h2>7. Segurança</h2>
+<ul>
+<li>Nenhum código é baixado da internet: todo o código vem dentro do pacote da extensão.</li>
+<li>A comunicação com o Emissor Nacional usa HTTPS e acontece na sua própria sessão.</li>
+<li>A extensão nunca clica no botão que emite a nota. Quem emite é sempre você.</li>
+</ul>
+<h2>8. Crianças</h2>
+<p>A extensão é uma ferramenta de trabalho para emissores de NFS-e e não se destina a menores de 18 anos.</p>
+<h2>9. Mudanças nesta política</h2>
+<p>Se a extensão passar a tratar dados de outro jeito (por exemplo, um plano pago com conta de usuário), esta política
+será atualizada antes, com a nova data no topo.</p>
+<h2>10. Contato</h2>
+<p>Dúvidas e pedidos sobre privacidade: pelo e-mail de contato do desenvolvedor informado na página do FilaNota na
+Chrome Web Store.</p><footer>Extensões independentes, sem vínculo com órgãos públicos ou com as plataformas citadas. Contato: pelo e-mail de suporte na página da extensão na Chrome Web Store.</footer></main></body></html>
